@@ -128,9 +128,9 @@ Then answer briefly, a sentence or two each:
 - The network does not settle on the average of the five starting frequencies. Which populations determine where it ends up, and why those?
 - If $m_{w \rightarrow u}$ were doubled to 0.20, would the equilibrium change? Would the time for *u* to reach it change much? Which rate limits how quickly *u* gets there?
 
-[^general]: See [The General Model](https://dyerlabteaching.github.io/PopulationSubdivision/narrative.html#sec-general-model) in the narrative, and [The General Model in R](https://dyerlabteaching.github.io/PopulationSubdivision/narrative.html#sec-general-model-r) for the simulation.
-[^matrix]: The [migration matrix](https://dyerlabteaching.github.io/PopulationSubdivision/narrative.html#the-migration-matrix) is a compact way to write all five equations; either the loop or the matrix is fine.
-[^equilibrium]: See [How Long Until Equilibrium?](https://dyerlabteaching.github.io/PopulationSubdivision/narrative.html#how-long-until-equilibrium) in the narrative.
+[^general]: See [The General Model](https://dyerlabteaching.github.io/Population-Subdivision/narrative.html#sec-general-model) in the narrative, and [The General Model in R](https://dyerlabteaching.github.io/Population-Subdivision/narrative.html#sec-general-model-r) for the simulation.
+[^matrix]: The [migration matrix](https://dyerlabteaching.github.io/Population-Subdivision/narrative.html#the-migration-matrix) is a compact way to write all five equations; either the loop or the matrix is fine.
+[^equilibrium]: See [How Long Until Equilibrium?](https://dyerlabteaching.github.io/Population-Subdivision/narrative.html#how-long-until-equilibrium) in the narrative.
 
 ## What You Turn In
 

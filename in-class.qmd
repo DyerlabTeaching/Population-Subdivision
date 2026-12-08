@@ -57,7 +57,7 @@ df <- data.frame( Generation = seq( 0, N ),
 head( df )
 ```
 
-Each generation, every population is a mixture of its residents and the immigrants from the populations it is connected to (see [The General Model](https://dyerlabteaching.github.io/PopulationSubdivision/narrative.html#sec-general-model) in the narrative).
+Each generation, every population is a mixture of its residents and the immigrants from the populations it is connected to (see [The General Model](https://dyerlabteaching.github.io/Population-Subdivision/narrative.html#sec-general-model) in the narrative).
 
 ```{r}
 for( i in 2:nrow( df ) ) {

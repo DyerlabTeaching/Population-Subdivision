@@ -2,7 +2,7 @@
 
 <!-- BEGIN module:header -->
 
-![Looking down over green desert scrub and rocky ridges to the Sea of Cortez south of Loreto, Baja California, with a small rocky island and a distant larger one offshore.](https://dyerlabteaching.github.io/PopulationSubdivision/media/module_image.jpg)
+![Looking down over green desert scrub and rocky ridges to the Sea of Cortez south of Loreto, Baja California, with a small rocky island and a distant larger one offshore.](https://dyerlabteaching.github.io/Population-Subdivision/media/module_image.jpg)
 
 <!-- END module:header -->
 
@@ -32,9 +32,9 @@ Few species are a single randomly mating population.  Most are broken into subpo
 
 <!-- BEGIN module:resources -->
 
-- The [slides](https://dyerlabteaching.github.io/PopulationSubdivision/slides.html) for this topic.
-- A longer [narrative](https://dyerlabteaching.github.io/PopulationSubdivision/narrative.html) that goes into more depth.
-- An [in-class](https://dyerlabteaching.github.io/PopulationSubdivision/in-class.html) activity.
+- The [slides](https://dyerlabteaching.github.io/Population-Subdivision/slides.html) for this topic.
+- A longer [narrative](https://dyerlabteaching.github.io/Population-Subdivision/narrative.html) that goes into more depth.
+- An [in-class](https://dyerlabteaching.github.io/Population-Subdivision/in-class.html) activity.
 - Wright S (1931) [Evolution in Mendelian populations](https://doi.org/10.1093/genetics/16.2.97). *Genetics* 16: 97–159, which introduced the island model.
 - Kimura M & Weiss GH (1964) [The stepping stone model of population structure and the decrease of genetic correlation with distance](https://doi.org/10.1093/genetics/49.4.561). *Genetics* 49: 561–576.
 
@@ -42,11 +42,11 @@ Few species are a single randomly mating population.  Most are broken into subpo
 
 ## Assessment
 
-- A [homework](https://dyerlabteaching.github.io/PopulationSubdivision/homework.html) assignment on the topic.
+- A [homework](https://dyerlabteaching.github.io/Population-Subdivision/homework.html) assignment on the topic.
 
 ## Logistics
 
-- A [Teaching Log](https://dyerlabteaching.github.io/PopulationSubdivision/log.html) record of delivery and notes.
+- A [Teaching Log](https://dyerlabteaching.github.io/Population-Subdivision/log.html) record of delivery and notes.
 
 ## Contact Information
 
